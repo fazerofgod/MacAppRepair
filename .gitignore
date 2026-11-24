@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Swift / builds
+AppRepair/.build/
+AppRepair/build/
+.swiftpm/
+
+# Données locales (journaux, sauvegardes)
+data/
+_backup_*/
+
+# Signature
+*.p12
+*.pem
+*.key

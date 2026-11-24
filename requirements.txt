@@ -1,0 +1,2 @@
+# macos_app_repair/requirements.txt
+# Aucune dépendance externe requise (stdlib uniquement)
